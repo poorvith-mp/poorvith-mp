@@ -1,159 +1,147 @@
 <div align="center">
 
 <a href="https://poorvithmp.com">
-  <img src="./assets/linkedin-cover.png" width="100%" alt="Poorvith M P: I Foresight before small problems become expensive." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner-light.png" width="100%" alt="Poorvith M P. I build the tools I wish I had. AIScrubber, envpreflight and GradeForge." />
+  </picture>
 </a>
 
 <br/><br/>
 
-<a href="https://poorvithmp.com">
-  <img src="./assets/logo-mark.svg" width="56" height="56" alt="Poorvith M P Mark" />
-</a>
+<img src="./assets/logo-mark.svg" width="52" height="52" alt="Poorvith M P logo" />
 
 # Poorvith M P
 
-<p align="center">
-  B.Tech CSE at Presidency University, Bengaluru · Software &amp; Product Builder
-</p>
+**Student developer · Open source · India**
 
-<p align="center">
-  <a href="https://poorvithmp.com"><img src="https://img.shields.io/badge/Portfolio-poorvithmp.com-4F4E3B?style=flat-square&labelColor=403A39" alt="Portfolio"/></a>
-  <a href="mailto:contact@poorvithmp.com"><img src="https://img.shields.io/badge/Email-contact@poorvithmp.com-917A71?style=flat-square&labelColor=403A39" alt="Email"/></a>
-  <a href="https://linkedin.com/in/poorvithmp"><img src="https://img.shields.io/badge/LinkedIn-in/poorvithmp-4F4E3B?style=flat-square&labelColor=403A39" alt="LinkedIn"/></a>
-  <a href="https://x.com/poorvith_mp"><img src="https://img.shields.io/badge/X-@poorvith__mp-917A71?style=flat-square&labelColor=403A39" alt="X"/></a>
-</p>
+I build small, local-first tools for the problems that keep coming back,<br/>and I write up what I learn shipping them.
+
+<a href="https://poorvithmp.com"><img src="https://img.shields.io/badge/Website-poorvithmp.com-2F6B3A?style=flat-square&labelColor=12301C" alt="Website: poorvithmp.com"/></a>
+<a href="https://poorvithmp.com/blog"><img src="https://img.shields.io/badge/Blog-what_I_learn-2F6B3A?style=flat-square&labelColor=12301C" alt="Blog"/></a>
+<a href="mailto:contact@poorvithmp.com"><img src="https://img.shields.io/badge/Email-contact@poorvithmp.com-2F6B3A?style=flat-square&labelColor=12301C" alt="Email: contact@poorvithmp.com"/></a>
 
 </div>
 
----
+<br/>
 
-## About
+## Tools I ship
 
-I'm a Computer Science student in Bengaluru building focused software around one habit: catch small problems before they become expensive. My tools run local-first so you can verify privacy boundaries, environment state, and academic math before anything breaks downstream.
-
----
-
-## Products
+All three run on your machine. Nothing you check, scrub or calculate is uploaded.
 
 <table width="100%">
 <tr>
-<td width="42%" valign="middle">
-  <a href="https://aiscrubber.poorvithmp.com">
-    <img src="./assets/aiscrubber-cover.svg" width="100%" alt="AIScrubber Cover"/>
-  </a>
+<td width="44%" valign="middle">
+  <a href="https://aiscrubber.poorvithmp.com"><img src="./assets/aiscrubber-cover.png" width="100%" alt="AIScrubber cover"/></a>
 </td>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
-<h3><img src="./assets/aiscrubber-logo.svg" width="20" height="20" valign="middle" alt="AIScrubber Logo"/> <a href="https://aiscrubber.poorvithmp.com">AIScrubber</a></h3>
+<h3><img src="./assets/aiscrubber-logo.svg" width="22" height="22" valign="middle" alt=""/> <a href="https://aiscrubber.poorvithmp.com">AIScrubber</a></h3>
 
 **Scrub sensitive text and images before you share them.**
 
-Browser-local privacy desk for deterministic credential masking, reversible prompt roundtrips, Unicode watermark cleanup, and image EXIF/C2PA stripping.
+Redacts keys and personal details with stable tokens, masks a prompt and restores it after, removes invisible text watermarks and strips photo metadata. In the browser, as a CLI and as an MCP server.
 
-<sub>Surface: Browser · CLI · MCP</sub>
+<sub>Browser · CLI · MCP</sub>
 
-<p>
-  <a href="https://poorvithmp.com/products/aiscrubber"><img src="https://img.shields.io/badge/Release-v3.0.0-917A71?style=flat-square&labelColor=403A39" alt="AIScrubber Release v3.0.0"/></a>
-  <a href="https://aiscrubber.poorvithmp.com"><img src="https://img.shields.io/badge/Launch-aiscrubber.poorvithmp.com-4F4E3B?style=flat-square&labelColor=403A39" alt="Launch AIScrubber"/></a>
-  <a href="https://poorvithmp.com/products/aiscrubber"><img src="https://img.shields.io/badge/Overview-poorvithmp.com-AE9489?style=flat-square&labelColor=403A39" alt="AIScrubber Overview"/></a>
-</p>
+<a href="https://aiscrubber.poorvithmp.com"><img src="https://img.shields.io/badge/Open-aiscrubber-2F6B3A?style=flat-square&labelColor=12301C" alt="Open AIScrubber"/></a>
+<a href="https://poorvithmp.com/tools/aiscrubber"><img src="https://img.shields.io/badge/v3.0.0-how_it_works-4F5A50?style=flat-square&labelColor=12301C" alt="AIScrubber v3.0.0: how it works"/></a>
 
 </td>
 </tr>
 <tr>
-<td width="42%" valign="middle">
-  <a href="https://gradeforge.poorvithmp.com">
-    <img src="./assets/gradeforge-cover.svg" width="100%" alt="GradeForge Cover"/>
-  </a>
+<td width="44%" valign="middle">
+  <a href="https://envpreflight.poorvithmp.com"><img src="./assets/envpreflight-cover.png" width="100%" alt="envpreflight cover"/></a>
 </td>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
-<h3><img src="./assets/gradeforge-logo.svg" width="20" height="20" valign="middle" alt="GradeForge Logo"/> <a href="https://gradeforge.poorvithmp.com">GradeForge</a></h3>
-
-**Change a grade. See what it does to your CGPA.**
-
-Offline-first SGPA and CGPA workspace with 16 regional and international presets, worked formula transparency, a target planner, and printable summaries.
-
-<sub>Surface: Browser · Offline PWA</sub>
-
-<p>
-  <a href="https://poorvithmp.com/products/gradeforge"><img src="https://img.shields.io/badge/Release-v2.1.0-917A71?style=flat-square&labelColor=403A39" alt="GradeForge Release v2.1.0"/></a>
-  <a href="https://gradeforge.poorvithmp.com"><img src="https://img.shields.io/badge/Launch-gradeforge.poorvithmp.com-4F4E3B?style=flat-square&labelColor=403A39" alt="Launch GradeForge"/></a>
-  <a href="https://poorvithmp.com/products/gradeforge"><img src="https://img.shields.io/badge/Overview-poorvithmp.com-AE9489?style=flat-square&labelColor=403A39" alt="GradeForge Overview"/></a>
-</p>
-
-</td>
-</tr>
-<tr>
-<td width="42%" valign="middle">
-  <a href="https://envpreflight.poorvithmp.com">
-    <img src="./assets/envpreflight-cover.svg" width="100%" alt="EnvPreflight Cover"/>
-  </a>
-</td>
-<td width="58%" valign="middle">
-
-<h3><img src="./assets/envpreflight-logo.svg" width="20" height="20" valign="middle" alt="EnvPreflight Logo"/> <a href="https://envpreflight.poorvithmp.com">EnvPreflight</a></h3>
+<h3><img src="./assets/envpreflight-logo.svg" width="22" height="22" valign="middle" alt=""/> <a href="https://envpreflight.poorvithmp.com">envpreflight</a></h3>
 
 **Check the setup before chasing the wrong bug.**
 
-Sub-3-second preflight auditor verifying local runtimes, service ports, Docker status, and `.env` key parity across CLI, MCP, and VS Code.
+One command reads the repo's own files and checks runtime versions, local services, Docker, free ports and missing `.env` keys, then prints a fix for each failure. It never reads a secret value.
 
-<sub>Surface: Web · CLI · MCP · VS Code</sub>
+<sub>CLI · MCP · GitHub Action</sub>
 
-<p>
-  <a href="https://poorvithmp.com/products/envpreflight"><img src="https://img.shields.io/badge/Release-v1.1.0-917A71?style=flat-square&labelColor=403A39" alt="EnvPreflight Release v1.1.0"/></a>
-  <a href="https://envpreflight.poorvithmp.com"><img src="https://img.shields.io/badge/Launch-envpreflight.poorvithmp.com-4F4E3B?style=flat-square&labelColor=403A39" alt="Launch EnvPreflight"/></a>
-  <a href="https://poorvithmp.com/products/envpreflight"><img src="https://img.shields.io/badge/Overview-poorvithmp.com-AE9489?style=flat-square&labelColor=403A39" alt="EnvPreflight Overview"/></a>
-</p>
+<a href="https://envpreflight.poorvithmp.com"><img src="https://img.shields.io/badge/Run-npx_@envpreflight/cli-2F6B3A?style=flat-square&labelColor=12301C" alt="Run npx @envpreflight/cli"/></a>
+<a href="https://poorvithmp.com/tools/envpreflight"><img src="https://img.shields.io/badge/v1.1.0-how_it_works-4F5A50?style=flat-square&labelColor=12301C" alt="envpreflight v1.1.0: how it works"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="middle">
+  <a href="https://gradeforge.poorvithmp.com"><img src="./assets/gradeforge-cover.png" width="100%" alt="GradeForge cover"/></a>
+</td>
+<td width="56%" valign="middle">
+
+<h3><img src="./assets/gradeforge-logo.svg" width="22" height="22" valign="middle" alt=""/> <a href="https://gradeforge.poorvithmp.com">GradeForge</a></h3>
+
+**Change a grade. See what it does to your CGPA.**
+
+SGPA and CGPA with the working shown, 16 grading presets, a custom scale editor, a GPA converter, a target planner and printable summaries. Installs as an app and works offline.
+
+<sub>Browser · Offline app</sub>
+
+<a href="https://gradeforge.poorvithmp.com"><img src="https://img.shields.io/badge/Open-gradeforge-2F6B3A?style=flat-square&labelColor=12301C" alt="Open GradeForge"/></a>
+<a href="https://poorvithmp.com/tools/gradeforge"><img src="https://img.shields.io/badge/v2.2.0-how_it_works-4F5A50?style=flat-square&labelColor=12301C" alt="GradeForge v2.2.0: how it works"/></a>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## Open Source
+## Open source
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/guillaumemeyer/watermarks-remover">watermarks-remover</a></h3>
+### [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)
 
-<p><img src="https://img.shields.io/badge/Role-Collaborator-4F4E3B?style=flat-square&labelColor=403A39" alt="Collaborator"/></p>
+<img src="https://img.shields.io/badge/Core_Collaborator-23k%2B_stars_·_Python-2F6B3A?style=flat-square&labelColor=12301C" alt="Core Collaborator, 23k+ stars, Python"/>
 
-Strips invisible zero-width Unicode watermarks and C2PA metadata from LLM text, documents, and images. Collaborator across scanner accuracy, pre-commit hooks, and `.docx`/`.pdf` stripping pipelines.
+I started with one pull request and became a Core Collaborator. I added a SynthID text sidecar, closed a path traversal hole, fixed match counting, stopped a pre-commit retry loop and added Word and PDF cleaning.
+
+<sub>PRs #320 · #325 · #339 · #340 · #341 · #369 · #371 · #384</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/PrithvijitBose/Knowledge-Agent">Knowledge-Agent</a></h3>
+### [Knowledge-Agent](https://github.com/PrithvijitBose/Knowledge-Agent)
 
-<p><img src="https://img.shields.io/badge/Role-Contributor-917A71?style=flat-square&labelColor=403A39" alt="Contributor"/></p>
+<img src="https://img.shields.io/badge/Contributor-Python-4F5A50?style=flat-square&labelColor=12301C" alt="Contributor, Python"/>
 
-Hybrid vector-graph retrieval and local reasoning pipeline for autonomous agents. Contributed multi-layer query pipelines, local embedding caching, deterministic citations, and cross-platform path support.
+Made it run the same on Windows, macOS and Linux, and made its answers cite the exact local document they came from.
+
+<sub>PRs #28 to #31 · #35 · #36 · #41 · #45 · #49</sub>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## Connect & Collaborate
+## Say hello
 
 <div align="center">
 
 <a href="https://poorvithmp.com">
-  <img src="./assets/business-portrait.png" width="100%" alt="Poorvith M P Contact Card" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-card-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contact-card-light.png" />
+    <img src="./assets/contact-card-light.png" width="80%" alt="Poorvith M P. Student developer, open source. I build the tools I wish I had. poorvithmp.com" />
+  </picture>
 </a>
 
 <br/><br/>
 
-<p>
-  <a href="mailto:contact@poorvithmp.com"><img src="https://img.shields.io/badge/Email-contact@poorvithmp.com-4F4E3B?style=flat-square&labelColor=403A39" alt="Email"/></a>
-  <a href="https://poorvithmp.com"><img src="https://img.shields.io/badge/Website-poorvithmp.com-917A71?style=flat-square&labelColor=403A39" alt="Website"/></a>
-  <a href="https://linkedin.com/in/poorvithmp"><img src="https://img.shields.io/badge/LinkedIn-in/poorvithmp-4F4E3B?style=flat-square&labelColor=403A39" alt="LinkedIn"/></a>
-  <a href="https://x.com/poorvith_mp"><img src="https://img.shields.io/badge/X-@poorvith__mp-917A71?style=flat-square&labelColor=403A39" alt="X"/></a>
-</p>
+<a href="mailto:contact@poorvithmp.com"><img src="https://img.shields.io/badge/Email-contact@poorvithmp.com-2F6B3A?style=flat-square&labelColor=12301C" alt="Email"/></a>
+<a href="https://linkedin.com/in/poorvithmp"><img src="https://img.shields.io/badge/LinkedIn-in/poorvithmp-2F6B3A?style=flat-square&labelColor=12301C" alt="LinkedIn"/></a>
+<a href="https://x.com/poorvith_mp"><img src="https://img.shields.io/badge/X-@poorvith__mp-2F6B3A?style=flat-square&labelColor=12301C" alt="X"/></a>
+<a href="https://www.instagram.com/poorvithmp"><img src="https://img.shields.io/badge/Instagram-@poorvithmp-2F6B3A?style=flat-square&labelColor=12301C" alt="Instagram"/></a>
+
+<sub>Feedback on a tool or an idea for one? Email me.</sub>
 
 </div>
